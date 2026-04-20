@@ -1,0 +1,9 @@
+.vs/
+
+bin/
+obj/
+*.user
+*.suo
+.idea/
+Thumbs.db
+.DS_Store  
