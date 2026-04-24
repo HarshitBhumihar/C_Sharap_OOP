@@ -1,0 +1,10 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace C_Sharp_oop.ObjectClass
+{
+    internal class Dispose
+    {
+    }
+}
